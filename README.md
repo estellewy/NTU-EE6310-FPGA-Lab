@@ -21,7 +21,7 @@ Each lab instruction will be published before the lab sections.
 **Please open an issue** to raise questions about the assignment itself. To send the issue to email box.
 
 > 💡 **Tip:** When creating an issue, please use the template provided and tag it with `question` to
-> Zhu Yucheng: YUCHENG007@e.ntu.edu.sg or Arda Yalcinkaya: E240224@e.ntu.edu.sg
+> Zhu Yucheng: [YUCHENG007@e.ntu.edu.sg] or Arda Yalcinkaya: [E240224@e.ntu.edu.sg]
 
 ---
 
